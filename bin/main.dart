@@ -6,7 +6,7 @@ import 'noteCLI.dart';
 void main() async {
   int flag = 0;
   while (flag != 6) {
-    print('\n--- NOTES APP ---');
+    print('\n******** NOTES APP ********');
     print('1. Create a new note');
     print('2. View all notes');
     print('3. Stream notes with delay');

@@ -26,6 +26,7 @@ void createNoteCLI(){
   saveNotes(notes);
   print('Note created successfully.');
 }
+
 int _getNextId(List<Note> notes){
   if (notes.isEmpty){
     return 1;
